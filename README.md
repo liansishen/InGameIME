@@ -183,4 +183,4 @@ BackpackEnhance 需要使用带背包面板搜索框的版本。聚焦面板搜�
 
 ## 许可证
 
-InGameIME 由 [liansishen](https://github.com/liansishen) 维护，使用 [MIT License](LICENSE) 发布。
+InGameIME 由 [liansishen](https://github.com/liansishen) 维护，使用 [MITNC-1.0 License](LICENSE)（`LicenseRef-MITNC-1.0`）发布。
